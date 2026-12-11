@@ -1,0 +1,5 @@
+submit50:
+  files:
+    - !exclude "*"
+    - !include "p10-tr1-*.py"
+  style: false
